@@ -47,5 +47,5 @@ alien_invasion/
 
 - 1-ci rol (Sistem Memarı): `settings.py`, `alien_invasion.py`, `requirements.txt` — vuqar seferli
 - 2-ci rol (Gəmi Mühəndisi): `ship.py`, `images/` — cavid tagizade
-- 3-cü rol (Silah Mühəndisi): `bullet.py` — Subhan memmedli
+- 3-cü rol (Silah Mühəndisi): `bullet.py` — Subhan memmedov
 - 4-cü rol (İdarəetmə Mühəndisi): `game_functions.py`, `README.md` — nurlan rustemli
