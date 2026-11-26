@@ -45,7 +45,7 @@ alien_invasion/
 
 ## Komanda üzvləri
 
-- 1-ci rol (Sistem Memarı): `settings.py`, `alien_invasion.py`, `requirements.txt` — _ad daxil edin_
-- 2-ci rol (Gəmi Mühəndisi): `ship.py`, `images/` — _ad daxil edin_
-- 3-cü rol (Silah Mühəndisi): `bullet.py` — _ad daxil edin_
-- 4-cü rol (İdarəetmə Mühəndisi): `game_functions.py`, `README.md` — _ad daxil edin_
+- 1-ci rol (Sistem Memarı): `settings.py`, `alien_invasion.py`, `requirements.txt` — vuqar seferli
+- 2-ci rol (Gəmi Mühəndisi): `ship.py`, `images/` — cavid tagizade
+- 3-cü rol (Silah Mühəndisi): `bullet.py` — Subhan memmedli
+- 4-cü rol (İdarəetmə Mühəndisi): `game_functions.py`, `README.md` — nurlan rustemli
